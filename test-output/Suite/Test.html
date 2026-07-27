@@ -1,0 +1,145 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>13/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Jan 18 10:16:12 EET 2026</td>
+</tr>
+<tr><td>Total time:</td><td>13 seconds (13293 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PathParameters.getJobWithValidId_Positive()'><b>getJobWithValidId_Positive</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PathParameters</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PathParameters@77fbd92c</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.JsonPathUtilityClass.jsonPathTest()'><b>jsonPathTest</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.JsonPathUtilityClass</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.JsonPathUtilityClass@67c27493</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.DeleteMethodExample.deleteObject_DeleteRequest()'><b>deleteObject_DeleteRequest</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.DeleteMethodExample</td>
+<td></td>
+<td>1</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.DeleteMethodExample@2f9f7dcf</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.EndToEndCRUDFlowExample.endToEnd_CRUD_Flow_Test()'><b>endToEnd_CRUD_Flow_Test</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.EndToEndCRUDFlowExample</td>
+<td></td>
+<td>2</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.EndToEndCRUDFlowExample@1bd4fdd</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PatchMethodExample.updateObject_PutRequest2()'><b>updateObject_PutRequest2</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PatchMethodExample</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PatchMethodExample@55183b20</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader.getValidateResponseHeader()'><b>getValidateResponseHeader</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader@5b8dfcc1</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample.createObject_PostRequest()'><b>createObject_PostRequest</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample</td>
+<td></td>
+<td>2</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample@1623b78d</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader.getValidateResponseHeader_Shortcut()'><b>getValidateResponseHeader_Shortcut</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader@5b8dfcc1</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.FirstPostRequest.getJobsList()'><b>getJobsList</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.FirstPostRequest</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.FirstPostRequest@59662a0b</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.QueryParameter.GetUsingQueryParameter()'><b>GetUsingQueryParameter</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.QueryParameter</td>
+<td></td>
+<td>1</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.QueryParameter@1a482e36</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample.updateObject_PutRequest()'><b>updateObject_PutRequest</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample@72967906</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample2.updateObject_PutRequest2()'><b>updateObject_PutRequest2</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample2</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample2@747ddf94</td></tr>
+<tr>
+<td title='RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample2.createObject_PostRequest()'><b>createObject_PostRequest</b><br>Test class: RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample2</td>
+<td></td>
+<td>0</td>
+<td>RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample2@35e2d654</td></tr>
+</table><p>
+</body>
+</html>

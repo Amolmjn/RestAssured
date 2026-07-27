@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.FirstPostRequest"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PathParameters"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.JsonPathUtilityClass"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.QueryParameter"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.ValidateResponseHeader"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.DeleteMethodExample"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PutMethodExample2"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PostMethodExample2"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.EndToEndCRUDFlowExample"/>
+      <class name="RestAssuredAPITesting.RestAssuredAPITesting.PatchMethodExample"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
